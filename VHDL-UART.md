@@ -20,7 +20,7 @@ The defaults are for 100MHz clock and 3Mbaud baudrate. The best is to leave them
         .rstn_i(1'b1 ),
         .clkop_o(system_clk ),
 
-This is example how to add PLL to Lattice FPGA design, was initially tested on CR00103-03 FPGA board. The PLL you need to create with Radiant IP catalog.
+This is an example how to add PLL to Lattice FPGA design, was initially tested on CR00103-03 FPGA board. The PLL you need to create with Radiant IP catalog.
 
 
 
