@@ -2,6 +2,10 @@ ONE WARE offers a VHDL UART project that allows quick and easy evaluation of the
 
 You need a FPGA board with USB UART connected to FPGA fabric pins. In case you have FPGA SoC board you may need additional USB UART adapter and flyby cables. The VHDL demo comes with a System Verilog top file, but do not worry System Verilog knowledge is not needed at all.
 
+# Getting started
+To get started you do not need even use ONE WARE Studio, you can use readily available files. First you need the VHDL UART demo files available from ONE WARE website, then you need the CNN VHDL exported files available from github. You do not need to-do any AI related training or generate any files or write any code. Just use what is already freely available online.
+
+# Porting 
 Porting to new board is rather simple. First you need to setup clock frequency and baudrate, for this you need edit file UART_Image_Interface.vhd
 
 entity UART_Image_Interface is\
