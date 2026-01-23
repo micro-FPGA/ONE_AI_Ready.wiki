@@ -9,6 +9,19 @@ entity UART_Image_Interface is\
         CLK_FREQ    : natural := 100_000_000;  -- System clock frequency in Hz\
         BAUD_RATE   : natural := 3_000_000;    --115200;      -- UART baud rate
 
-The defaults are for 100MHz clock and 3Mbaud baudrate. The best is to leave them as is and add a 100MHz PLL in your System Verilog toplevel file.
+The defaults are for 100MHz clock and 3Mbaud baudrate. The best is to leave them as is and add a 100MHz PLL in your System Verilog toplevel file cnn_fpga_demo.v:
+
+    // Use 100MHz clock as main system clock
+    // assign system_clk = hvio_pllrefclk;
+    
+    // insert PLL here
+    PLL100MHz PLL(
+        .clki_i(hvio_pllrefclk ),
+        .rstn_i(1'b1 ),
+        .clkop_o(system_clk ),
+
+This is example how to add PLL to Lattice FPGA design, was initially tested on CR00103-03 FPGA board. The PLL you need to create with Radiant IP catalog.
+
+
 
 
