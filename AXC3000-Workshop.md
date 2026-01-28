@@ -2,6 +2,6 @@ In 2025 Arrow organized a series of workshops with ONE AI targeting AXC3000 boar
 
 The workshop code is available from GitHub [here](https://github.com/ArrowElectronics/altera_workshops). The same Quartus project can also be used with AXE5000, the pinout is the same.
 
-#Testing
+# Testing
 
 There are precompiled SOF files available. But those do not work, we tried and got CNN output stuck 0, no values reported.
