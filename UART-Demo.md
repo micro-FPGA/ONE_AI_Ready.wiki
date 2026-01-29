@@ -38,3 +38,6 @@ This is an example how to add PLL to Lattice FPGA design, was initially tested o
 
 This example for Altera devices.
 
+# Testing
+For testing ONE WARE provides a nice python application that uses your webcam and sends the image data to the FPGA CNN. And result is displayed in numeric form. You need to provide COM port name and baudrate when starting this script.
+
