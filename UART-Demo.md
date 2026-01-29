@@ -26,6 +26,14 @@ The defaults are for 100MHz clock and 3Mbaud baudrate. The best is to leave them
 
 This is an example how to add PLL to Lattice FPGA design, was initially tested on CR00103-03 FPGA board. The PLL you need to create with Radiant IP catalog.
 
+    // Use 100MHz clock as main system clock
+    //assign system_clk = hvio_pllrefclk;
+	 
+    PLL100MHz PLL(
+        .inclk0(hvio_pllrefclk ),
+        .areset(1'b0 ),
+        .c0(system_clk ),
+        .locked( ));	 
 
-
+This example for Altera devices.
 
