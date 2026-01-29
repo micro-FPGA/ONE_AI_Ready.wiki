@@ -8,4 +8,4 @@ The same Quartus project can also be used with AXE5000, the pinout is the same.
 
 # Testing
 
-There are precompiled SOF files available. However, those do not work, we tried and got CNN output stuck at 0, no values reported.
+There are precompiled SOF files available. However, those do not work, we tried and got CNN output stuck at 0, no values reported. After migration and new compile the values returned changed to insane numbers and the uart handler freezes.
