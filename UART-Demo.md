@@ -28,7 +28,8 @@ This is an example how to add PLL to Lattice FPGA design, was initially tested o
 
     // Use 100MHz clock as main system clock
     // assign system_clk = hvio_pllrefclk;
-	 
+
+    // insert PLL here	 
     PLL100MHz PLL(
         .inclk0(hvio_pllrefclk ),
         .areset(1'b0 ),
