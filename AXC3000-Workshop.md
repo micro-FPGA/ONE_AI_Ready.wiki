@@ -4,8 +4,8 @@ The workshop code is available from GitHub [here](https://github.com/ArrowElectr
 
 # Porting
 
-The same Quartus project can also be used with AXE5000, the pinout is the same. Unfortunatly changing the FPGA device does not work well, there is problem migrating one IP core.
+The same Quartus project can also be used with AXE5000, the pinout is the same. 
 
 # Testing
 
-There are precompiled SOF files available. But those do not work, we tried and got CNN output stuck 0, no values reported.
+There are precompiled SOF files available. However, those do not work, we tried and got CNN output stuck at 0, no values reported.
