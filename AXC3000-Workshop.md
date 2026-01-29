@@ -4,7 +4,7 @@ The workshop code is available from GitHub [here](https://github.com/ArrowElectr
 
 # Porting
 
-The same Quartus project can also be used with AXE5000, the pinout is the same. 
+The same Quartus project can also be used with AXE5000, the pinout is the same only need to change the device name. 
 
 # Testing
 
